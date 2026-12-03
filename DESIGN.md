@@ -51,8 +51,9 @@ Weights: 500 meta, 600 labels and buttons, 700 values, 800 headings and hero num
 ## Spacing and layout
 
 4px scale: `--s1` 4 · `--s2` 8 · `--s3` 12 · `--s4` 16 · `--s5` 20 · `--s6` 24 · `--s8` 32 · `--s10` 40.
-Content max width 1120px. At 920px and up: a 380px sticky summary column beside the meal log.
-Below that: one column, a floating "Add food" button, and dialogs become bottom sheets.
+Content max width 1120px. At 920px and up: a 380px column (summary, weight, week) beside Quick add and the meal log.
+Below that: one column ordered summary → Quick add → log → weight → week, a floating "Add food" button,
+and dialogs become bottom sheets.
 
 ## Shape and depth
 
@@ -68,6 +69,11 @@ Shadows: `--shadow-1` for resting cards, `--shadow-2` for dialogs, the floating 
 - **Calorie ring**: 14px stroke, primary; turns warning color when over, with the label "kcal over".
 - **Week chart**: single series, 26px bars with 4px rounded tops anchored to the baseline, dashed target line,
   value label only on the selected day, hover tooltip, hidden data table for screen readers.
+- **Weight chart**: two series, so it has a legend: gray 3px dots for daily weigh-ins and a 2px primary line for the
+  7-day average, with an end marker on the latest point, three light gridlines, hover crosshair and tooltip,
+  and a hidden data table.
+- **Quick add rows**: surface-2 tiles with the food, last-used portion, kcal and protein, and a round primary plus.
+- **Favorites**: a star button (`aria-pressed`) that fills with primary when on.
 - **Sheets**: `<dialog>`; centered 560px on desktop, full-width bottom sheet on phones.
 - **Chips**: pill filters; the pressed chip inverts to text-on-background.
 

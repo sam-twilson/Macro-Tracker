@@ -16,7 +16,7 @@ window.FOOD_DB = [
   ["Rotisserie chicken, mixed meat with skin", "Meat & Poultry", "3 oz", 85, 190, 23, 0, 11, 0],
   ["Ground turkey 98/2, raw", "Meat & Poultry", "4 oz", 112, 120, 26, 0, 2, 0, "lean extra lean 98% fat free"],
   ["Ground turkey 93/7, raw", "Meat & Poultry", "4 oz", 112, 170, 22, 0, 9, 0, "lean"],
-  ["Ground beef 93/7, raw", "Meat & Poultry", "4 oz", 112, 170, 23, 0, 8, 0, "lean hamburger"],
+  ["Ground beef 93/7, raw", "Meat & Poultry", "4 oz", 112, 170, 23, 0, 8, 0, "lean hamburger, 93% lean"],
   ["Ground beef 90/10, raw", "Meat & Poultry", "4 oz", 112, 200, 23, 0, 11, 0, "hamburger"],
   ["Ground beef 85/15, raw", "Meat & Poultry", "4 oz", 112, 240, 21, 0, 17, 0, "hamburger"],
   ["Ground beef 80/20, raw", "Meat & Poultry", "4 oz", 112, 290, 19, 0, 23, 0, "hamburger"],

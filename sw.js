@@ -1,6 +1,6 @@
 /* Offline support: the app shell is cached so the tracker opens without a connection.
    Scanning and online search still need the internet. */
-const CACHE = 'macro-tracker-v1';
+const CACHE = 'macro-tracker-v2';
 const SHELL = [
   './',
   'index.html',
